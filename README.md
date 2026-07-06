@@ -7,4 +7,4 @@
 
 Даже 50-100 рублей сильно помогут! 
 
-Поддержать: [Donation Alerts](яhttps://www.donationalerts.com/r/remonsur)
+Поддержать: [Donation Alerts](https://www.donationalerts.com/r/remonsur)
